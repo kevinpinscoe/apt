@@ -160,17 +160,17 @@ MD5sum: d3b5012410eb8f2fe5635c0cde4fed77
 Description: Sleep for N seconds with a live countdown status line on stderr
 
 Package: skills-tui
-Version: 4.0.0
+Version: 4.0.1
 Architecture: arm64
 Maintainer: Kevin P. Inscoe <kevin.inscoe@gmail.com>
 Installed-Size: 3200
 Homepage: https://github.com/kevinpinscoe/skills-tui
 Priority: optional
 Section: 
-Filename: pool/main/s/skills-tui/skills-tui_4.0.0_arm64.deb
-Size: 1212890
-SHA256: d9b9cef2f8aed136c5a6e6857dc1bbcbe9cf082e1ebec5e3951389b6dfde8a9e
-SHA1: 0dfbad4087fcf65f352c470a684a4fc6a8ae075b
-MD5sum: 69405ae377d2bed74a058a092a9288c1
+Filename: pool/main/s/skills-tui/skills-tui_4.0.1_arm64.deb
+Size: 1209140
+SHA256: 77c95caca120f993c176b4cb180a70a12f8a63938a60cbe4ed4ba6bdc277d24c
+SHA1: 1294754d3a27850fdd74ce4a5d0394581cc41cd8
+MD5sum: 0604df1b2dcd566c89e7111ea4670eb5
 Description: Interactive TUI skill chooser
 
